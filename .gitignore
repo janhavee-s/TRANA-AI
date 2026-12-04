@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Local SQLite database (auto-generated at runtime)
+*.db
+*.sqlite
+*.sqlite3
+
+# macOS & IDE metadata
+.DS_Store
+.vscode/
+.idea/
+*.swp
